@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "boxpvpviewmodel",
+  "version": "${version}",
+  "name": "Danilo Aura BoxPvP Mod",
+  "description": "Viewmodel, vida na cabeca, hitbox grossa, HUDs de box pvp e cosmeticos. Menu: Right Shift.",
+  "authors": ["Voce"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.boxpvp.viewmodel.ViewmodelMod"]
+  },
+  "mixins": ["boxpvpviewmodel.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
